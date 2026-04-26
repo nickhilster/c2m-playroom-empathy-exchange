@@ -55,6 +55,9 @@ Exchange can be designed around generosity loops rather than scarcity loops.
 - Token mint, token gift, token receive.
 - Local profile shelf for collected tokens.
 
+## Shared Evaluation Rubric
+- See `EVALUATION_RUBRIC.md` for a consistent review matrix across c2m Playroom contributions.
+
 ## Teaser Video Storyboard (30 seconds)
 1. Shot 1 (0-4s): Calm ledger field with a single prompt card floating center.
 2. Shot 2 (4-8s): User gesture draws a brief path; token core begins forming.
