@@ -1,0 +1,16 @@
+{
+  "id": "empathy-exchange",
+  "title": "Empathy Exchange",
+  "description": "A reflective token marketplace built around gifting and reciprocity loops.",
+  "author": {
+    "name": "Code2Motion Contributor",
+    "url": "https://github.com/nickhilster"
+  },
+  "version": "0.1.0",
+  "iframe_url": "https://empathy-exchange.vercel.app/",
+  "thumbnail_url": "./prototype-screen.svg",
+  "interact_style": "gift",
+  "tags": ["social", "reflection", "token", "remix"],
+  "permissions": ["pointer"],
+  "c2m_format_version": "1.0"
+}

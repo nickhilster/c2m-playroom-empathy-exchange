@@ -55,5 +55,14 @@ Exchange can be designed around generosity loops rather than scarcity loops.
 - Token mint, token gift, token receive.
 - Local profile shelf for collected tokens.
 
+## Teaser Video Storyboard (30 seconds)
+1. Shot 1 (0-4s): Calm ledger field with a single prompt card floating center.
+2. Shot 2 (4-8s): User gesture draws a brief path; token core begins forming.
+3. Shot 3 (8-12s): Mint animation reveals layered token with motion signature.
+4. Shot 4 (12-17s): Two choices appear: Keep Token or Gift Token.
+5. Shot 5 (17-22s): Gift selected; token departs into commons stream.
+6. Shot 6 (22-27s): Incoming anonymous gift arrives and unfolds into color bloom.
+7. Shot 7 (27-30s): Profile shelf updates with both sent and received artifacts.
+
 ## Why This Matters to c2m-verse
 Empathy Exchange introduces prosocial mechanics native to generative interaction. It expands c2m-verse from "experiences you consume" to "artifacts you circulate with intent."
